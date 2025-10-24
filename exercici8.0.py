@@ -1,0 +1,14 @@
+n = -1
+while n != 0:
+    n = int(input('Digite um valor: '))
+
+    match n:
+        case 1:
+            print(' você digitou um')
+        case 2,4:
+            print(' você digitou dois')
+        case 3:
+            print(' você digitou três')
+        case _:
+            print(' você digitou outra coisa')
+print('\n\nFim do programa.')
